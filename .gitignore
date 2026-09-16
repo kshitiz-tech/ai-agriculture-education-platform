@@ -1,0 +1,55 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large datasets
+data/agriculture/raw/*
+data/agriculture/processed/*
+data/education/raw/*
+data/education/processed/*
+
+# Keep directories
+!data/agriculture/raw/.gitkeep
+!data/agriculture/processed/.gitkeep
+!data/education/raw/.gitkeep
+!data/education/processed/.gitkeep
+
+# ML artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.pkl
+*.joblib
+
+# Logs
+*.log
+
+# Coverage/testing
+.coverage
+htmlcov/
+.pytest_cache/
