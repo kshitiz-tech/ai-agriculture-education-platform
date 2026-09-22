@@ -1,0 +1,83 @@
+name: ML experiment
+description: Define a reproducible agriculture or education ML experiment.
+title: "[Experiment]: "
+labels: ["ml", "experiment", "review-needed"]
+body:
+  - type: dropdown
+    id: application
+    attributes:
+      label: Application
+      options:
+        - Agriculture
+        - Education
+        - Shared methodology
+    validations:
+      required: true
+  - type: input
+    id: experiment_id
+    attributes:
+      label: Experiment ID
+      placeholder: AGRI-EXP-001 or EDU-EXP-001
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question or hypothesis
+      description: Make it specific and testable.
+    validations:
+      required: true
+  - type: textarea
+    id: baseline
+    attributes:
+      label: Baseline and comparison
+      description: Name the simple baseline and the method being evaluated.
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Dataset and split
+      description: Record source, license, exact version, split strategy, and leakage checks. Do not include private data.
+    validations:
+      required: true
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Experimental protocol
+      placeholder: Preprocessing, features, model/config, seeds, hardware assumptions, and stopping rule
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Metrics and success criteria
+      description: Select metrics before running the experiment and define what would count as useful evidence.
+    validations:
+      required: true
+  - type: textarea
+    id: artifacts
+    attributes:
+      label: Expected artifacts
+      placeholder: Config, metrics file, plots, model-card update, commit SHA, and external model location
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Risks and limitations
+      description: Include bias, privacy, false positives/negatives, generalization, and compute constraints as relevant.
+  - type: checkboxes
+    id: reproducibility
+    attributes:
+      label: Reproducibility checklist
+      options:
+        - label: Dataset version and license will be recorded.
+          required: true
+        - label: Random seed and dependencies will be recorded.
+          required: true
+        - label: Failed or negative results will also be documented.
+          required: true
+        - label: Large datasets and weights will not be committed to Git.
+          required: true
+        - label: Reported claims will not exceed the evaluation evidence.
+          required: true
+

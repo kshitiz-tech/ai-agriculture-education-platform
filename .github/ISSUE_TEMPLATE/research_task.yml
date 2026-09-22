@@ -1,0 +1,54 @@
+name: Research task
+description: Track literature review, dataset investigation, or technical decision research.
+title: "[Research]: "
+labels: ["research", "review-needed"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Decision or question
+      description: What exact uncertainty should this research resolve?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Define what is included, excluded, and the stopping point.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Preferred evidence
+      placeholder: Primary papers, official documentation, dataset cards, licenses, benchmarks
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Deliverable
+      placeholder: ADR, comparison table, recommendation, annotated bibliography, or feasibility note
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Needed by
+      placeholder: YYYY-MM-DD or milestone name
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies or affected components
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Completion standard
+      options:
+        - label: Sources and dates will be cited.
+          required: true
+        - label: Verified facts, inferences, and open questions will be separated.
+          required: true
+        - label: The result will end with a concrete recommendation or documented uncertainty.
+          required: true
+

@@ -1,0 +1,6 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Team discussion
+    url: https://github.com/OWNER/REPOSITORY/discussions
+    about: Ask general questions or discuss ideas that are not yet actionable tasks. Replace OWNER/REPOSITORY first.
+
