@@ -1,0 +1,52 @@
+name: Documentation task
+description: Create, correct, or improve project documentation.
+title: "[Docs]: "
+labels: ["documentation", "review-needed"]
+body:
+  - type: dropdown
+    id: document
+    attributes:
+      label: Documentation area
+      options:
+        - Main README
+        - Setup or contributor guide
+        - API documentation
+        - Architecture or ADR
+        - ML model or experiment documentation
+        - Data documentation
+        - Meeting notes
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: Current gap or error
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Required change
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      placeholder: |
+        - [ ] Commands were tested
+        - [ ] Links work
+        - [ ] Examples match the current API
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Verification
+      options:
+        - label: The documentation will match the current repository behavior.
+          required: true
+        - label: Sensitive values will be replaced with safe placeholders.
+          required: true
+

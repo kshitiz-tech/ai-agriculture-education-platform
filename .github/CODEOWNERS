@@ -1,0 +1,34 @@
+# =========================================================
+# AI Agriculture + Education Platform
+# CODEOWNERS
+# =========================================================
+
+* @kshitiz-tech @raybeennaan
+
+/.github/                  @kshitiz-tech @raybeennaan
+/docs/                     @kshitiz-tech @raybeennaan
+/PROJECT_CONSTITUTION.md   @kshitiz-tech @raybeennaan
+/README.md                 @kshitiz-tech @raybeennaan
+
+/apps/agriculture/ml/       @kshitiz-tech
+/data/agriculture/          @kshitiz-tech
+/models/agriculture/        @kshitiz-tech
+/tests/agriculture/ml/      @kshitiz-tech
+
+/apps/agriculture/frontend/   @msarimn
+/apps/agriculture/backend/    @msarimn
+/apps/agriculture/dashboard/  @msarimn
+
+/apps/education/ml/         @hushaymadzingira
+/data/education/            @hushaymadzingira
+/models/education/          @hushaymadzingira
+/tests/education/ml/        @hushaymadzingira
+
+/apps/education/frontend/   @MdSafwanBinRashid
+/apps/education/backend/    @MdSafwanBinRashid
+
+/shared/                    @raybeennaan
+/infrastructure/            @raybeennaan
+/scripts/                   @raybeennaan
+/tests/                     @raybeennaan
+/.github/workflows/         @raybeennaan @kshitiz-tech

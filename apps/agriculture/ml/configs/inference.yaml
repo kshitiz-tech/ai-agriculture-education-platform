@@ -1,0 +1,24 @@
+model:
+  name: color_stress_baseline
+  version: 0.1.0
+  seed: 42
+  dataset_version: not_trained_baseline
+
+preprocessing:
+  supported_formats:
+    - JPEG
+    - PNG
+    - TIFF
+  tile_size: 256
+  color_mode: RGB
+
+output_contract:
+  field_id: string
+  image_id: string
+  clusters:
+    cluster_id: integer
+    disease: string
+    confidence: float
+    severity: string
+    coordinates: list
+    affected_area_m2: float_or_null

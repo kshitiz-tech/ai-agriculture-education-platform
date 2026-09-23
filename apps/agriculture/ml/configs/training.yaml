@@ -1,0 +1,18 @@
+baseline:
+  name: color_stress_baseline
+  type: heuristic
+  training_required: false
+  seed: 42
+  dataset_version: not_trained_baseline
+
+future_training:
+  candidate_models:
+    - lightweight_cnn_classifier
+    - semantic_segmentation_model
+  required_metrics:
+    - precision
+    - recall
+    - f1
+    - iou
+    - false_positive_rate
+    - false_negative_rate

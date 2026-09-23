@@ -1,0 +1,77 @@
+name: Bug report
+description: Report reproducible incorrect behavior in the platform.
+title: "[Bug]: "
+labels: ["bug", "review-needed"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include passwords, API keys, private student data, or other sensitive information.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Agriculture frontend
+        - Agriculture backend
+        - Agriculture ML/data
+        - Education frontend
+        - Education backend
+        - Education ML/data
+        - Infrastructure/CI
+        - Documentation
+        - Unknown or cross-component
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clearly describe the incorrect behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start...
+        2. Submit...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Local/staging, OS, browser, Python/Node version, commit SHA
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or screenshots
+      description: Remove secrets and private data before attaching evidence.
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact and scope
+      description: Who or what is affected? Is there a workaround?
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I searched existing issues for duplicates.
+          required: true
+        - label: I removed credentials and sensitive data.
+          required: true
+        - label: I can reproduce this on the named commit or version.
+          required: true
+

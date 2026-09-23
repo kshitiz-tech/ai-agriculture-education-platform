@@ -53,3 +53,5 @@ data/education/processed/*
 .coverage
 htmlcov/
 .pytest_cache/
+*.swp
+*.swo
