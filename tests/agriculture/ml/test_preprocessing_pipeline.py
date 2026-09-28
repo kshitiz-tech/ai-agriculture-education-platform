@@ -64,6 +64,7 @@ def test_predict_disease_regions_returns_contract(tmp_path: Path) -> None:
 
     assert result["field_id"] == "field_001"
     assert result["image_id"] == "stressed_field"
+    assert result["image"] == {"width": 64, "height": 64, "format": "PNG"}
     assert result["model"]["name"] == "color_stress_baseline"
     assert result["model"]["seed"] == 42
     assert len(result["clusters"]) == 1

@@ -29,6 +29,11 @@ def predict_disease_regions(
     return {
         "field_id": field_id,
         "image_id": metadata.image_id,
+        "image": {
+            "width": metadata.width,
+            "height": metadata.height,
+            "format": metadata.format,
+        },
         "model": {
             "name": "color_stress_baseline",
             "version": "0.1.0",

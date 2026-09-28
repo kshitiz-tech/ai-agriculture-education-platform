@@ -41,6 +41,11 @@ IoU, false positive rate, and false negative rate against a versioned dataset.
 {
   "field_id": "field_001",
   "image_id": "drone_image_001",
+  "image": {
+    "width": 4096,
+    "height": 4096,
+    "format": "PNG"
+  },
   "model": {
     "name": "color_stress_baseline",
     "version": "0.1.0",
@@ -65,6 +70,10 @@ IoU, false positive rate, and false negative rate against a versioned dataset.
   ]
 }
 ```
+
+The image dimensions and each cluster's pixel coordinates form the frontend
+overlay contract. The UI uses them as an SVG view box, so affected regions
+remain aligned with the Blender render at every responsive display size.
 
 ## Run Locally
 
