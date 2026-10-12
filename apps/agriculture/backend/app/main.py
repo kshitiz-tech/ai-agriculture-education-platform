@@ -6,11 +6,12 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from apps.agriculture.backend.app.api.routes.predictions import router as predictions_router
+from apps.agriculture.backend.app.api.routes.videos import router as videos_router
 
 app = FastAPI(
     title="Agriculture Intelligence API",
     version="0.1.0",
-    description="Disease-region analysis for exported Blender field renders.",
+    description="Ramie drone-video disease-region demo and still-image analysis.",
 )
 
 frontend_origins = os.getenv(
@@ -24,6 +25,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 app.include_router(predictions_router, prefix="/api/v1")
+app.include_router(videos_router, prefix="/api/v1")
 
 
 @app.get("/health")

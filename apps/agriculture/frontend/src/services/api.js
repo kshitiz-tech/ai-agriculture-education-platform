@@ -24,3 +24,20 @@ export async function analyzeRender({ file, fieldId, tileSize = 128 }) {
 
   return response.json();
 }
+
+export function videoUrl(path) {
+  return `${API_BASE_URL.replace(/\/$/, "")}${path.replace(/^\/api\/v1/, "")}`;
+}
+
+export async function analyzeVideo({ file, fieldId }) {
+  const body = new FormData();
+  body.append("video", file);
+  body.append("field_id", fieldId);
+  const response = await fetch(`${API_BASE_URL}/videos/analyze`, { method: "POST", body });
+  if (!response.ok) {
+    let message = "The video could not be analyzed.";
+    try { message = (await response.json()).detail ?? message; } catch { /* Keep default. */ }
+    throw new Error(message);
+  }
+  return response.json();
+}

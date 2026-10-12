@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import { analyzeRender } from "./services/api.js";
+import VideoWorkspace from "./VideoWorkspace.jsx";
 import { affectedPercentage, polygonPoints, severityColors } from "./utils/regions.js";
 
 function FieldViewer({ imageUrl, prediction, overlaysVisible }) {
@@ -47,6 +48,7 @@ function FieldViewer({ imageUrl, prediction, overlaysVisible }) {
 }
 
 function App() {
+  const [mode, setMode] = useState("video");
   const fileInput = useRef(null);
   const [file, setFile] = useState(null);
   const [imageUrl, setImageUrl] = useState("");
@@ -99,9 +101,11 @@ function App() {
           <span className="brand-mark">V</span>
           <span>VERDANT <small>FIELD INTELLIGENCE</small></span>
         </a>
-        <div className="status"><span /> Baseline model online</div>
+        <nav className="mode-nav" aria-label="Analysis mode"><button className={mode === "video" ? "selected" : ""} onClick={() => setMode("video")}>Drone video</button><button className={mode === "image" ? "selected" : ""} onClick={() => setMode("image")}>Still image</button></nav>
+        <div className="status"><span /> Demo model online</div>
       </header>
 
+      {mode === "video" ? <VideoWorkspace /> : <>
       <section className="hero">
         <div>
           <p className="eyebrow">Agriculture visualization · Issue #2</p>
@@ -178,6 +182,7 @@ function App() {
           </div>
         </div>
       </section>
+      </>}
     </main>
   );
 }
