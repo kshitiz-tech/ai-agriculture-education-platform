@@ -93,3 +93,15 @@ input:focus, select:focus { border-color: var(--acid); }
   .metric-strip div:last-child { border-bottom: 0; }
   .legend small { display: none; }
 }
+
+.mode-nav { display: flex; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: 3px; }
+.mode-nav button { border: 0; padding: 8px 14px; border-radius: 2px; color: var(--muted); background: transparent; font: 10px "DM Mono", monospace; text-transform: uppercase; letter-spacing: .07em; }
+.mode-nav button.selected { color: var(--ink); background: var(--acid); }
+.video-stage { min-height: 480px; display: grid; place-items: center; padding: 24px; }
+.video-stage video { display: block; width: 100%; max-height: min(65vh, 640px); background: #080a08; }
+.processing { color: var(--acid); font-size: 12px; line-height: 1.5; }
+.video-results { max-width: 1440px; margin: auto; padding: 38px clamp(24px, 5vw, 76px); display: flex; align-items: center; justify-content: space-between; gap: 24px; border-top: 1px solid var(--line); }
+.video-results h2 { margin: 0; font-size: 24px; font-weight: 500; }
+.video-results p:last-child { color: var(--muted); font-size: 12px; }
+.download-button { display: inline-block; padding: 14px 18px; color: var(--ink); background: var(--acid); font-size: 12px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+@media (max-width: 680px) { .topbar { gap: 12px; } .brand { font-size: 11px; } .mode-nav button { padding: 7px; font-size: 9px; } .video-results { display: block; } .video-legend { gap: 8px; } }

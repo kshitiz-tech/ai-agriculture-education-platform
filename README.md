@@ -24,3 +24,12 @@ npm run dev
 Visit `http://localhost:5173`. See the agriculture
 [frontend](apps/agriculture/frontend/README.md), [backend](apps/agriculture/backend/README.md),
 and [ML baseline](apps/agriculture/ml/README.md) documentation for details.
+
+The agriculture frontend now opens on the ramie drone-video workflow. Upload a
+short video to view and download an annotated MP4. The still-image workflow
+remains available from the **Still image** tab. Video inference uses a dummy
+YOLO-style adapter until trained ramie disease weights are supplied; see the
+[backend guide](apps/agriculture/backend/README.md) for the model hook and
+video limits.
+
+Two downloaded stock clips and pre-rendered overlays are described in the [video demo guide](docs/demo-videos.md).
