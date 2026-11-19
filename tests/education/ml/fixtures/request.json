@@ -1,0 +1,11 @@
+{
+  "student_id": "student_123",
+  "timeseries": [
+    {
+      "timestamp": "2026-01-01",
+      "quiz_score": 0.72,
+      "attendance": 0.9,
+      "engagement": 0.6
+    }
+  ]
+}

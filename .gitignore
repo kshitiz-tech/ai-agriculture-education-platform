@@ -46,6 +46,9 @@ data/education/processed/*
 *.pkl
 *.joblib
 
+# Locally generated Education baseline coefficients and evaluation output
+/models/education/*.json
+
 # Logs
 *.log
 
