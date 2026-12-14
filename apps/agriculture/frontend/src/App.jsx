@@ -7,7 +7,9 @@ function FieldViewer({ imageUrl, prediction, overlaysVisible }) {
   if (!imageUrl) {
     return (
       <div className="viewer-empty">
-        <div className="empty-icon" aria-hidden="true">⌁</div>
+        <div className="sample-artwork" aria-hidden="true">
+          <div className="empty-icon">⌁</div>
+        </div>
         <h2>Your field render will appear here</h2>
         <p>Export a top-down PNG, JPEG, or TIFF from Blender, then select it to begin.</p>
       </div>
@@ -119,7 +121,7 @@ function App() {
         <aside className="control-panel">
           <div className="panel-heading">
             <span>01</span>
-            <div><h2>Render input</h2><p>Top-down exports align best.</p></div>
+            <div><h2>Render input</h2><p><small>Top-down exports align best.</small></p></div>
           </div>
           <form onSubmit={submit}>
             <input
